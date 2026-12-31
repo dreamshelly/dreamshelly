@@ -6,5 +6,5 @@
 <div align="center"> 𓏲 ๋࣭ ࣪ ˖ #1 shelly, goob, dandy, and gourdy fictkin! </div>
 <div align="center"> egosharing astro, sprout, and bassie yume ໒꒱ </div>
 <div align="center"> doubles DO NOT interact with me! </div>
-<div align="center"> <a href=https://dreamshelly.atabook.org>atabook</a> . . <a href="https://rentry.co/ddreams">rentry</a></div>
+<div align="center"> <a href=https://dreamshelly.atabook.org>atabook</a> . . <a href="https://shelliez.straw.page">strawpage</a></div>
 
